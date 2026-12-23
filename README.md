@@ -341,6 +341,7 @@ Temporal Action Detection &amp; Weakly Supervised & Semi Supervised Temporal Act
 8. [Learning High-Quality Pseudo-Labels for Point-Supervised Temporal Action Localization](https://arxiv.org/abs/2610.35516) (arXiv 2026) [code](https://github.com/zhenyingfang/LHQP)
 9. (LTKT) [Breaking Temporal Ambiguity: Linguistic Temporal Knowledge Transfer for Weakly-Supervised Action Localization](https://aclanthology.org/2026.emnlp-main.1350/) (EMNLP 2026)
 10. [Proposal Score Realignment Guided by Semantic Completeness for Weakly Supervised Temporal Action Localization](https://eccv.ecva.net/virtual/2026/poster/5348) (ECCV 2026)
+11. [Learning Fine-Grained Class-Aware Background Modeling for Point-Supervised Temporal Action Localization](https://arxiv.org/abs/2612.33208) (arXiv 2026)
 
 ## 2025
 
