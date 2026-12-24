@@ -124,6 +124,7 @@ Temporal Action Detection &amp; Weakly Supervised & Semi Supervised Temporal Act
 17. [Single-stage Temporal Action Detection with Coarse-to-Fine Auxiliary Supervision and asymmetric boundary prior](https://www.sciencedirect.com/science/article/pii/S0031320326021436) (PR 2026)
 18. [What Places an Action Boundary? Structure-Aware Attribution for Temporal Action Localization](https://arxiv.org/abs/2611.25815) (arXiv 2026)
 19. [Boundary Distance Regression and Adaptive Depth Allocation for Temporal Action Localization](https://bmvc2026.bmva.org/proceedings/papers/paper_00116/) (BMVC 2026)
+20. [EvQuorum: Turning Detector Disagreement into Evidence for Event-Based Temporal Action Detection](https://arxiv.org/abs/2612.38857) (arXiv 2026)
 
 ## 2025
 
